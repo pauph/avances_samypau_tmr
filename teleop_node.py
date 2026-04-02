@@ -54,7 +54,7 @@ Manual Control:
 Land: 2
 ---------------------------
 Start Mission_square_1: y
-Start Window Mission: p
+Start Windows_mission: p
 Start Mission_orange_window: o
 Start Teleop: t
 Emergency: x
