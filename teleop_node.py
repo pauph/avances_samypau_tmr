@@ -55,6 +55,7 @@ Land: 2
 ---------------------------
 Start Mission_square_1: y
 Start Windows_mission: p
+Start Mission_helipad: u
 Start Mission_orange_window: o
 Start Teleop: t
 Emergency: x
@@ -154,7 +155,7 @@ class BebopTeleop:
                 print("\n--- Starting Mission Square---")
                 self.supervisor.start_mission("mission_square_1") 
             elif key == 'u':
-                self.supervisor.start_mission("mission_square_2")
+                self.supervisor.start_mission("mission_helipad")
             elif key == 'p':
                 self.supervisor.start_mission("mission_windows")
             elif key == 'o':
